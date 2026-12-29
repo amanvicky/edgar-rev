@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use edgar-rev in your research or work, please cite it as below."
+title: "edgar-rev"
+authors:
+  - family-names: "Elugam"
+    given-names: "Aman"
+    alias: "amanvicky"
+repository-code: "https://github.com/amanvicky/edgar-rev"
+url: "https://github.com/amanvicky/edgar-rev"
+abstract: "A defensive real-time trap for scanners and brute-forcers: fake SSH banner, telnet-style login and HTTP service, live attack feed, and JSONL forensics."
+keywords:
+  - honeypot
+  - intrusion-detection
+  - blue-team
+  - cybersecurity
+  - python
